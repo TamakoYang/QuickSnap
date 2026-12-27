@@ -1,0 +1,10 @@
+# QuickSnap 运行依赖（Python 3.8，Windows 10/11 x64）
+PyQt5==5.15.10
+winsdk==1.0.0b10
+ctranslate2==4.5.0
+sentencepiece==0.2.0
+numpy==1.24.4
+
+# 打包与构建期脚本（scripts/make_icon.py、scripts/fetch_models.py）额外需要
+pyinstaller==6.22.3
+pillow==10.3.0
